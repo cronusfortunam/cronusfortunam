@@ -14,13 +14,15 @@ A free Windows utility that reduces colour banding in the Steam Big Picture star
 
 <p>
   <a href="https://github.com/cronusfortunam/steam-big-picture-deband"><strong>Explore the project →</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/cronusfortunam/steam-big-picture-deband/releases/latest"><strong>Download for Windows →</strong></a>
+  <a href="https://github.com/cronusfortunam/steam-big-picture-deband/releases/latest/download/Steam-Big-Picture-Deband-Windows-x64.zip"><strong>Windows x64 ZIP →</strong></a>
 </p>
 
 <details>
-  <summary>See the app and visual comparison</summary>
+  <summary>Compare the original and corrected Steam intro at 2.4 seconds</summary>
   <br>
-  <img src="https://raw.githubusercontent.com/cronusfortunam/steam-big-picture-deband/main/docs/media/demo.gif" alt="The Deband app and a synthetic gradient comparison before and after processing" width="680">
+  <img src="https://raw.githubusercontent.com/cronusfortunam/steam-big-picture-deband/main/docs/media/controller-comparison-preview.png" alt="Steam controller frame © Valve. Original on the left, Deband on the right, with equal contrast enhancement below." width="680">
+
+  Steam intro frame © Valve. The bottom row boosts contrast equally on both sides.
 </details>
 
 ## Art & web
