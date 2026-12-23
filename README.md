@@ -20,9 +20,9 @@ A free Windows utility that reduces colour banding in the Steam Big Picture star
 <details>
   <summary>Compare the original and corrected Steam intro at 2.4 seconds</summary>
   <br>
-  <img src="https://raw.githubusercontent.com/cronusfortunam/steam-big-picture-deband/main/docs/media/controller-comparison-preview.png" alt="Steam controller frame © Valve. Original on the left, Deband on the right, with equal contrast enhancement below." width="680">
+  <img src="https://raw.githubusercontent.com/cronusfortunam/steam-big-picture-deband/main/docs/media/controller-comparison-preview.png" alt="Steam controller frame © Valve. Original on the left, Deband on the right, in the original blue." width="680">
 
-  Steam intro frame © Valve. The bottom row boosts contrast equally on both sides.
+  Steam intro frame © Valve. Both versions use the same brightness and color settings.
 </details>
 
 ## Art & web
