@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title description">
+<title id="title">Cronus Fort(e)</title>
+<desc id="description">Art, design and practical code. A dark editorial banner with abstract motion lines.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#121c28"/><stop offset="1" stop-color="#1b2e3a"/></linearGradient>
+<linearGradient id="wave" x1="0" x2="1"><stop stop-color="#d1ad81" stop-opacity=".08"/><stop offset=".6" stop-color="#d1ad81" stop-opacity=".6"/><stop offset="1" stop-color="#78b8b2" stop-opacity=".65"/></linearGradient>
+<clipPath id="crop"><rect width="1200" height="270" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1200" height="270" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.5">
+<path d="M578 294 Q728 286 790 127 T1084 -21 T1250 50"/>
+<path d="M609 292 Q750 268 810 137 T1112 -17 T1250 64"/>
+<path d="M641 294 Q775 253 833 145 T1140 -10 T1250 84"/>
+<path d="M673 295 Q798 239 857 153 T1168 -3 T1250 104"/>
+<path d="M705 296 Q821 226 881 162 T1196 4 T1250 124"/>
+<path d="M735 296 Q845 215 904 171 T1224 13 T1250 144"/>
+<path d="M765 296 Q870 204 928 181 T1252 24"/>
+<path d="M796 296 Q894 193 952 190 T1280 32"/>
+<path d="M827 296 Q918 184 976 199 T1308 44"/>
+</g>
+<circle cx="1058" cy="85" r="8" fill="#d1ad81"/>
+<circle cx="1058" cy="85" r="19" fill="none" stroke="#d1ad81" stroke-opacity=".5"/>
+<path d="M66 64h63" stroke="#d1ad81" stroke-width="3"/>
+<text x="66" y="146" font-size="67" font-family="Georgia, serif" fill="#f3efe9">Cronus Fort(e)</text>
+<text x="69" y="199" font-size="24" letter-spacing="3.1" font-family="Arial, Helvetica, sans-serif" fill="#b9d1d1">ART, DESIGN &amp; PRACTICAL CODE</text>
+</g>
+</svg>
